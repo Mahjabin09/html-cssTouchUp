@@ -1,0 +1,128 @@
+
+.maincontainer{
+    width: 1200px;
+    height: 600vh;
+    margin: auto;
+    font-family: calibri;
+    background-color:rgb(231, 239, 239);
+}
+nav{
+    background-color: gainsboro;
+    display: flex;
+    justify-content: space-between;
+}
+.spanitem{
+    color: rgb(45, 45,154);
+    font-size: 14px;
+    font-size: bold;
+    margin-left: 10px;
+    padding-right: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.middlecontainer{
+    display: flex;
+}
+.thincolumn{
+    width: 30%;
+    height: 90vh;
+    border-radius: 10px;
+    background-image: linear-gradient(to bottom,aqua,rgb(130,165,199));
+}
+h1{
+    margin-left: 10px;
+}
+.SemesterName{
+     background-color: rgba(255, 255, 255, 0.495);
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding-left: 10px;
+    padding-top: 10px;
+    box-sizing: border-box;
+    height: 38px;
+    color: gray;
+
+}
+.cardBody{
+    background-color: white;
+    height: 150px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    margin-top: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 8px;
+
+}
+.cardheader{
+    color: rgb(45, 45,154);
+    font-weight: bold;
+    padding-top: 5px;
+}
+p{
+    color:grey;
+}
+.btn{
+    color: white;
+    background-image: linear-gradient(to right,blue,gold);
+    border: none;
+    border-radius: 3px;
+    height: 30px;
+}
+.fatcolumn{
+    width: 70%;
+    height: 90hv;
+
+}
+.coursebox{
+    border-radius: 10px;
+    background-color: rgb(249, 247, 247);
+    width: 100%;
+    height: 110px;
+}
+#regheader{
+    color: rgb(45, 45,154);
+    size: 14px;
+    margin-left: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+table{
+    height: 60px;
+    width: 98%;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-collapse:collapse;
+    border-color: rgb(209, 209, 209);
+}
+#header{
+    color: white;
+    font-weight: bold;
+}
+tr{
+text-align: start;
+    color: rgb(6, 6, 6);
+    padding: 5px;
+    background-image: linear-gradient(to right, rgb(214, 136, 57),  silver);
+}
+.inputitem{
+    width: 98%;
+    margin-left: 10px;
+    border: none;
+    height: 30px;
+    border-radius: 5px;
+}
+.formitem{
+    margin-left: 10px;
+    margin-top: 5px;
+    
+}
+footer{
+    background-image: linear-gradient(to right,orange,green,silver);
+    height: 40px;
+    text-align: center;
+    color: white;
+}
